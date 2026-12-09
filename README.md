@@ -1,4 +1,4 @@
-# Vaelora — Worn with grace.
+# Ardhvi — Worn with grace.
 
 A luxury fine-jewellery storefront built with **Next.js 15 (App Router)**, **TypeScript**, **Tailwind CSS**, **Framer Motion**, **Zustand** and **lucide-react**.
 

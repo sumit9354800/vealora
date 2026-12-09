@@ -8,9 +8,9 @@ import { images } from '@/data/images';
 
 export const metadata: Metadata = {
   title: 'Journal',
-  description: 'Guides from Vaelora on ring sizing, the diamond 4Cs and caring for fine jewellery.',
+  description: 'Guides from Ardhvi on ring sizing, the diamond 4Cs and caring for fine jewellery.',
   alternates: { canonical: '/journal' },
-  openGraph: { title: 'Journal | Vaelora', url: '/journal' },
+  openGraph: { title: 'Journal | Ardhvi', url: '/journal' },
 };
 
 const fmt = new Intl.DateTimeFormat('en-IN', { day: 'numeric', month: 'long', year: 'numeric' });

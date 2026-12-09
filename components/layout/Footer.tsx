@@ -18,7 +18,7 @@ export default function Footer() {
         <div className="grid gap-12 lg:grid-cols-12">
           {/* Brand + newsletter */}
           <div className="lg:col-span-4">
-            <p className="font-serif text-3xl tracking-[0.35em]">VAELORA</p>
+            <p className="font-serif text-3xl tracking-[0.35em]">ARDHVI</p>
             <p className="mt-2 font-serif text-lg italic text-gold">{site.tagline}</p>
             <p className="mt-8 max-w-sm text-sm leading-relaxed text-ivory/75">
               Private previews, new collections and notes on caring for fine jewellery. Sent rarely.
@@ -101,7 +101,7 @@ export default function Footer() {
           </p>
         </div>
         <p className="mt-8 text-xs text-ivory/60">
-          © {new Date().getFullYear()} Vaelora Fine Jewellery. All rights reserved.
+          © {new Date().getFullYear()} Ardhvi Fine Jewellery. All rights reserved.
         </p>
       </div>
     </footer>

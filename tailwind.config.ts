@@ -1,7 +1,7 @@
 import type { Config } from 'tailwindcss';
 
 /**
- * Vaelora design tokens.
+ * Ardhvi design tokens.
  * Brand colours are defined once as CSS variables in app/globals.css
  * and referenced here, so changing a hex value there re-themes the whole site.
  */

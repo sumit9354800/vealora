@@ -25,7 +25,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     description: product.description,
     alternates: { canonical: `/product/${product.slug}` },
     openGraph: {
-      title: `${product.name} | Vaelora`,
+      title: `${product.name} | Ardhvi`,
       description: product.description,
       url: `/product/${product.slug}`,
       images: [{ url: product.images[0].src, alt: product.images[0].alt }],
@@ -135,7 +135,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
                         All gold is BIS hallmarked with a six-digit HUID you can verify on the BIS CARE app.{' '}
                         {hasDiamond
                           ? `${product.stone === 'lab-grown-diamond' ? 'Lab-grown diamonds are' : 'Diamonds are'} graded by IGI or GIA, and the certificate travels with your piece.`
-                          : 'Gemstones are natural and accompanied by a Vaelora authenticity card.'}
+                          : 'Gemstones are natural and accompanied by a Ardhvi authenticity card.'}
                       </p>
                     ),
                   },
@@ -155,7 +155,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
                       <p>
                         Put your jewellery on last and take it off first. Avoid perfume, chlorine and household
                         cleaners. Clean gently with warm water, mild soap and a soft brush, then dry with a lint-free
-                        cloth. Store pieces separately in the Vaelora pouch. Complimentary cleaning is offered once a
+                        cloth. Store pieces separately in the Ardhvi pouch. Complimentary cleaning is offered once a
                         year.
                       </p>
                     ),

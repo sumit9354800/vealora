@@ -8,9 +8,9 @@ import { images } from '@/data/images';
 
 export const metadata: Metadata = {
   title: 'Our Story',
-  description: 'The story of Vaelora: modern Indian fine jewellery, made slowly by master karigars with traceable stones and hallmarked gold.',
+  description: 'The story of Ardhvi: modern Indian fine jewellery, made slowly by master karigars with traceable stones and hallmarked gold.',
   alternates: { canonical: '/our-story' },
-  openGraph: { title: 'Our Story | Vaelora', url: '/our-story' },
+  openGraph: { title: 'Our Story | Ardhvi', url: '/our-story' },
 };
 
 const values = [
@@ -25,7 +25,7 @@ export default function OurStoryPage() {
     <>
       <PageHeader
         crumb="Our Story"
-        eyebrow="Vaelora"
+        eyebrow="Ardhvi"
         title="Worn with grace."
         intro="A modern Indian jewellery house, built on the belief that the finest pieces are the ones you never want to take off."
       />
@@ -38,7 +38,7 @@ export default function OurStoryPage() {
           <p className="eyebrow mb-4">The Beginning</p>
           <h2 className="!mt-0">A quieter kind of luxury</h2>
           <p>
-            Vaelora was founded in Mumbai by a jeweller’s daughter and a designer who shared a frustration: Indian fine
+            Ardhvi was founded in Mumbai by a jeweller’s daughter and a designer who shared a frustration: Indian fine
             jewellery was either heavy with ornament or thin on craft. They wanted something in between. Pieces with the
             integrity of heritage workmanship and the clarity of modern design.
           </p>

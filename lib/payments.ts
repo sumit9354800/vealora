@@ -67,7 +67,7 @@ const mockProvider: PaymentProvider = {
  *         key: process.env.NEXT_PUBLIC_RAZORPAY_KEY_ID,
  *         amount: rzpOrder.amount,
  *         currency: 'INR',
- *         name: 'Vaelora',
+ *         name: 'Ardhvi',
  *         order_id: rzpOrder.id,
  *         prefill: { name: order.customer.name, email: order.customer.email, contact: order.customer.phone },
  *         theme: { color: '#0F2E2A' },

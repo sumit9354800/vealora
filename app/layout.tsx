@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     template: `%s | ${site.name}`,
   },
   description: site.description,
-  keywords: ['fine jewellery India', 'diamond rings', 'bridal jewellery', 'BIS hallmarked gold', 'lab-grown diamonds', 'Vaelora'],
+  keywords: ['fine jewellery India', 'diamond rings', 'bridal jewellery', 'BIS hallmarked gold', 'lab-grown diamonds', 'Ardhvi'],
   openGraph: {
     type: 'website',
     locale: 'en_IN',

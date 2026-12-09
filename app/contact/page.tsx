@@ -7,9 +7,9 @@ import { WhatsAppIcon } from '@/components/ui/Icons';
 
 export const metadata: Metadata = {
   title: 'Contact',
-  description: 'Contact Vaelora client care by phone, WhatsApp or email, or visit our Mumbai salon.',
+  description: 'Contact Ardhvi client care by phone, WhatsApp or email, or visit our Mumbai salon.',
   alternates: { canonical: '/contact' },
-  openGraph: { title: 'Contact | Vaelora', url: '/contact' },
+  openGraph: { title: 'Contact | Ardhvi', url: '/contact' },
 };
 
 export default function ContactPage() {
@@ -29,7 +29,7 @@ export default function ContactPage() {
             <li className="flex gap-4">
               <MapPin size={20} strokeWidth={1} className="shrink-0 text-gold-dark" aria-hidden />
               <address className="not-italic text-charcoal-soft">
-                <span className="block font-serif text-xl text-charcoal">Vaelora Salon</span>
+                <span className="block font-serif text-xl text-charcoal">Ardhvi Salon</span>
                 {a.line1}, {a.line2}
                 <br />
                 {a.city}, {a.state} {a.pincode}
@@ -94,7 +94,7 @@ export default function ContactPage() {
           </svg>
           <div className="relative text-center">
             <MapPin size={28} strokeWidth={1} className="mx-auto text-gold-dark" aria-hidden />
-            <p className="mt-3 font-serif text-2xl">Vaelora Salon, {a.city}</p>
+            <p className="mt-3 font-serif text-2xl">Ardhvi Salon, {a.city}</p>
             <a
               href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${a.line2}, ${a.city}`)}`}
               target="_blank"

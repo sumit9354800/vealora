@@ -1,6 +1,6 @@
 /**
  * ------------------------------------------------------------------
- * VAELORA — CENTRAL IMAGE LIBRARY
+ * ARDHVI — CENTRAL IMAGE LIBRARY
  * ------------------------------------------------------------------
  * Every image on the site is referenced from this file.
  * To use your own photography:
@@ -61,7 +61,7 @@ export const productImages: Record<string, ImageAsset> = {
 /** Branded fallback image shown when a product has no imagery. */
 export const fallbackImage: ImageAsset = {
   src: '',
-  alt: 'Vaelora jewellery',
+  alt: 'Ardhvi jewellery',
 };
 
 /* --------------------------- Editorial imagery --------------------------- */
@@ -133,3 +133,8 @@ export const images = {
     'jewellery-care': { src: u('photo-1601121141461-9d6647bca1ed', 1600), alt: 'Necklace resting on soft linen' },
   } as Record<string, ImageAsset>,
 };
+
+
+
+// VAELORA = Ardhvi , Ardhvi
+

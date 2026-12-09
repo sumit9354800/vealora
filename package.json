@@ -1,8 +1,8 @@
 {
-  "name": "vaelora",
+  "name": "ardhvi",
   "version": "1.0.0",
   "private": true,
-  "description": "Vaelora — modern Indian fine jewellery. Worn with grace.",
+  "description": "Ardhvi — modern Indian fine jewellery. Worn with grace.",
   "scripts": {
     "dev": "next dev",
     "build": "next build",

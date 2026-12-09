@@ -6,9 +6,9 @@ import { images } from '@/data/images';
 
 export const metadata: Metadata = {
   title: 'Custom Design',
-  description: 'Design a bespoke Vaelora piece with our atelier: engagement rings, bridal sets and heirloom redesigns.',
+  description: 'Design a bespoke Ardhvi piece with our atelier: engagement rings, bridal sets and heirloom redesigns.',
   alternates: { canonical: '/custom-design' },
-  openGraph: { title: 'Custom Design | Vaelora', url: '/custom-design' },
+  openGraph: { title: 'Custom Design | Ardhvi', url: '/custom-design' },
 };
 
 const steps = [
@@ -52,7 +52,7 @@ export default function CustomDesignPage() {
           <MockForm
             submitLabel="Submit Design Request"
             successTitle="Your request has been received"
-            successText="A Vaelora design consultant will call you within one working day to begin the conversation."
+            successText="A Ardhvi design consultant will call you within one working day to begin the conversation."
             fields={[
               { kind: 'text', name: 'name', label: 'Full name', required: true },
               { kind: 'tel', name: 'phone', label: 'Mobile number', required: true, placeholder: '+91' },

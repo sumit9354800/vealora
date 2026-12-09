@@ -7,9 +7,9 @@ import { Gift, PenLine, Package } from 'lucide-react';
 
 export const metadata: Metadata = {
   title: 'Gifting',
-  description: 'Fine jewellery gifts from Vaelora, presented in our signature box with a handwritten note.',
+  description: 'Fine jewellery gifts from Ardhvi, presented in our signature box with a handwritten note.',
   alternates: { canonical: '/gifting' },
-  openGraph: { title: 'Gifting | Vaelora', url: '/gifting' },
+  openGraph: { title: 'Gifting | Ardhvi', url: '/gifting' },
 };
 
 export default function GiftingPage() {

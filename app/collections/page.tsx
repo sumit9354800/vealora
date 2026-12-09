@@ -7,9 +7,9 @@ import { parseShopParams } from '@/lib/search-params';
 export const metadata: Metadata = {
   title: 'All Jewellery',
   description:
-    'Explore Vaelora fine jewellery: diamond rings, earrings, necklaces, bangles and pendants in hallmarked gold and platinum.',
+    'Explore Ardhvi fine jewellery: diamond rings, earrings, necklaces, bangles and pendants in hallmarked gold and platinum.',
   alternates: { canonical: '/collections' },
-  openGraph: { title: 'All Jewellery | Vaelora', url: '/collections' },
+  openGraph: { title: 'All Jewellery | Ardhvi', url: '/collections' },
 };
 
 export default async function CollectionsPage({
@@ -24,7 +24,7 @@ export default async function CollectionsPage({
         crumbs={[{ label: 'Collections' }]}
         eyebrow="The Collection"
         title="All Jewellery"
-        description="Every Vaelora piece, from first diamonds to bridal heirlooms. Hallmarked, certified and finished by hand."
+        description="Every Ardhvi piece, from first diamonds to bridal heirlooms. Hallmarked, certified and finished by hand."
       />
       <ShopView key={JSON.stringify({ filters, sort })} products={getAllProducts()} initialFilters={filters} initialSort={sort} />
     </div>

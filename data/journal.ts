@@ -36,7 +36,7 @@ export const posts: Post[] = [
       { type: 'p', text: 'Add a note at checkout or message us on WhatsApp and we will send a reusable sizer before you order.' },
       { type: 'table', head: ['Indian size', 'Diameter (mm)', 'Circumference (mm)'], rows: [['8', '15.3', '48.0'], ['10', '15.9', '50.0'], ['12', '16.5', '51.9'], ['14', '17.2', '54.0'], ['16', '17.8', '55.9'], ['18', '18.5', '58.1']] },
       { type: 'h2', text: 'Between two sizes?' },
-      { type: 'ul', items: ['Choose the larger size for wide bands over 4 mm.', 'Measure at the end of the day, when fingers are slightly larger.', 'Remember that your first resizing with Vaelora is complimentary.'] },
+      { type: 'ul', items: ['Choose the larger size for wide bands over 4 mm.', 'Measure at the end of the day, when fingers are slightly larger.', 'Remember that your first resizing with Ardhvi is complimentary.'] },
     ],
   },
   {
@@ -76,7 +76,7 @@ export const posts: Post[] = [
       { type: 'h2', text: 'Store with care' },
       { type: 'p', text: 'Keep each piece in its own pouch or compartment. Diamonds can scratch gold and other stones. Fasten chains to prevent tangling.' },
       { type: 'h2', text: 'Annual check' },
-      { type: 'p', text: 'Bring your Vaelora pieces to us once a year for complimentary cleaning, polishing and a prong check.' },
+      { type: 'p', text: 'Bring your Ardhvi pieces to us once a year for complimentary cleaning, polishing and a prong check.' },
     ],
   },
 ];

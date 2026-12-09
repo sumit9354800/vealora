@@ -20,7 +20,7 @@ export default function FloatingActions() {
         href={whatsappLink()}
         target="_blank"
         rel="noopener noreferrer"
-        aria-label="Chat with Vaelora on WhatsApp"
+        aria-label="Chat with Ardhvi on WhatsApp"
         className="flex h-12 w-12 items-center justify-center rounded-full bg-emerald text-ivory ring-1 ring-gold/60 transition-transform duration-400 ease-lux hover:scale-105"
       >
         <WhatsAppIcon className="h-6 w-6" />

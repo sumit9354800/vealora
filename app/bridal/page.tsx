@@ -7,9 +7,9 @@ import { images } from '@/data/images';
 
 export const metadata: Metadata = {
   title: 'The Bridal Edit',
-  description: 'Bridal diamond jewellery by Vaelora: solitaires, chandbalis, collars and bangles for the wedding and beyond.',
+  description: 'Bridal diamond jewellery by Ardhvi: solitaires, chandbalis, collars and bangles for the wedding and beyond.',
   alternates: { canonical: '/bridal' },
-  openGraph: { title: 'The Bridal Edit | Vaelora', url: '/bridal' },
+  openGraph: { title: 'The Bridal Edit | Ardhvi', url: '/bridal' },
 };
 
 export default function BridalPage() {

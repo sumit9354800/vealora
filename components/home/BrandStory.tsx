@@ -19,7 +19,7 @@ export default function BrandStory() {
             </h2>
             <div className="mt-8 h-px w-12 bg-gold" />
             <p className="mt-8 leading-relaxed text-ivory/80">
-              Vaelora began with a simple belief: that fine jewellery should feel personal long before it becomes an
+              Ardhvi began with a simple belief: that fine jewellery should feel personal long before it becomes an
               heirloom. Each piece is drawn, set and polished by master karigars, with stones we can trace and gold we
               hallmark without exception.
             </p>
@@ -28,7 +28,7 @@ export default function BrandStory() {
               what she likes.
             </p>
             <Link href="/our-story" className="btn btn-outline-light mt-10">
-              Discover Vaelora
+              Discover Ardhvi
             </Link>
           </Reveal>
         </div>

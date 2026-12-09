@@ -1,7 +1,7 @@
 'use client';
 
 /**
- * Cart store (Zustand, persisted to localStorage under "vaelora-cart").
+ * Cart store (Zustand, persisted to localStorage under "ardhvi-cart").
  */
 import { create } from 'zustand';
 import { persist, createJSONStorage } from 'zustand/middleware';
@@ -45,7 +45,7 @@ export const useCart = create<CartState>()(
         })),
       clear: () => set({ items: [] }),
     }),
-    { name: 'vaelora-cart', storage: createJSONStorage(() => localStorage) },
+    { name: 'ardhvi-cart', storage: createJSONStorage(() => localStorage) },
   ),
 );
 

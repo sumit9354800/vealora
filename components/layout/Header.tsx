@@ -95,11 +95,11 @@ export default function Header() {
         {/* Centre: wordmark */}
         <Link
           href="/"
-          aria-label="Vaelora home"
+          aria-label="Ardhvi home"
           className="font-serif text-[22px] font-normal tracking-[0.35em] text-charcoal md:text-[28px]"
           onMouseEnter={() => setMegaOpen(false)}
         >
-          VAELORA
+          ARDHVI
         </Link>
 
         {/* Right: actions */}

@@ -5,17 +5,17 @@
 import type { Category } from '@/lib/types';
 
 export const site = {
-  name: 'Vaelora',
+  name: 'Ardhvi',
   tagline: 'Worn with grace.',
   description:
-    'Vaelora is modern Indian fine jewellery. Diamond, gold and bridal pieces, BIS hallmarked and certified, made to be worn with grace.',
-  url: 'https://www.vaelora.com', // change to your production domain
+    'Ardhvi is modern Indian fine jewellery. Diamond, gold and bridal pieces, BIS hallmarked and certified, made to be worn with grace.',
+  url: 'https://www.ardhvi.com', // change to your production domain
   announcement: 'Complimentary insured shipping across India | BIS Hallmarked',
   whatsapp: '919999999999', // placeholder, international format without +
   phone: '+91 99999 99999',
-  email: 'care@vaelora.com',
+  email: 'care@ardhvi.com',
   address: {
-    line1: 'Vaelora Salon, 2nd Floor',
+    line1: 'Ardhvi Salon, 2nd Floor',
     line2: 'Placeholder Road, Bandra West',
     city: 'Mumbai',
     state: 'Maharashtra',
@@ -30,7 +30,7 @@ export const site = {
   },
 };
 
-export const whatsappLink = (message = 'Hello Vaelora, I would like some help choosing a piece.') =>
+export const whatsappLink = (message = 'Hello Ardhvi, I would like some help choosing a piece.') =>
   `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(message)}`;
 
 export const collectionNav: { label: string; category: Category; blurb: string }[] = [

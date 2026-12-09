@@ -16,7 +16,7 @@ export const trustPoints = [
   {
     Icon: RefreshCcw,
     title: 'Lifetime Exchange',
-    text: 'Exchange any Vaelora piece at its prevailing gold and diamond value, for life.',
+    text: 'Exchange any Ardhvi piece at its prevailing gold and diamond value, for life.',
   },
   {
     Icon: ShieldCheck,
@@ -27,9 +27,9 @@ export const trustPoints = [
 
 export default function WhyVaelora({ withHeading = true }: { withHeading?: boolean }) {
   return (
-    <section className="section border-y border-gold/40 bg-ivory-dark/50" aria-label="Why Vaelora">
+    <section className="section border-y border-gold/40 bg-ivory-dark/50" aria-label="Why Ardhvi">
       <div className="container">
-        {withHeading && <SectionHeading eyebrow="The Vaelora Promise" title="Assurance in every detail" />}
+        {withHeading && <SectionHeading eyebrow="The Ardhvi Promise" title="Assurance in every detail" />}
         <ul className="mt-12 grid grid-cols-2 gap-x-6 gap-y-12 md:mt-16 lg:grid-cols-4">
           {trustPoints.map(({ Icon, title, text }, i) => (
             <Reveal as="li" key={title} delay={i * 0.1} className="text-center">

@@ -7,9 +7,9 @@ import { images } from '@/data/images';
 
 export const metadata: Metadata = {
   title: 'Certification & Quality',
-  description: 'How Vaelora certifies quality: BIS hallmarking with HUID for gold, and IGI or GIA grading for diamonds.',
+  description: 'How Ardhvi certifies quality: BIS hallmarking with HUID for gold, and IGI or GIA grading for diamonds.',
   alternates: { canonical: '/certification' },
-  openGraph: { title: 'Certification & Quality | Vaelora', url: '/certification' },
+  openGraph: { title: 'Certification & Quality | Ardhvi', url: '/certification' },
 };
 
 export default function CertificationPage() {
@@ -27,7 +27,7 @@ export default function CertificationPage() {
           <p className="eyebrow">Gold</p>
           <h2 className="!mt-3">BIS Hallmarking</h2>
           <p>
-            Every Vaelora piece in gold is hallmarked by a Bureau of Indian Standards (BIS) assaying centre, as required
+            Every Ardhvi piece in gold is hallmarked by a Bureau of Indian Standards (BIS) assaying centre, as required
             by Indian law. The hallmark certifies the purity of the metal and consists of three marks:
           </p>
           <ul>
@@ -90,7 +90,7 @@ export default function CertificationPage() {
             {
               title: 'How does lifetime exchange work?',
               content:
-                'Bring back any Vaelora piece and we will credit the prevailing value of the gold and certified diamonds towards a new purchase, with no deduction on diamond value. Gold is valued at the day’s rate for its purity.',
+                'Bring back any Ardhvi piece and we will credit the prevailing value of the gold and certified diamonds towards a new purchase, with no deduction on diamond value. Gold is valued at the day’s rate for its purity.',
             },
             {
               title: 'Are your gemstones treated?',

@@ -29,7 +29,7 @@ export async function generateMetadata({ params }: { params: Promise<{ category:
     title,
     description: descriptions[category],
     alternates: { canonical: `/collections/${category}` },
-    openGraph: { title: `${title} | Vaelora`, description: descriptions[category], url: `/collections/${category}` },
+    openGraph: { title: `${title} | Ardhvi`, description: descriptions[category], url: `/collections/${category}` },
   };
 }
 

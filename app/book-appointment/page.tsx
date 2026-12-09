@@ -8,9 +8,9 @@ import { site } from '@/data/site';
 
 export const metadata: Metadata = {
   title: 'Book a Consultation',
-  description: 'Book a private video consultation or an in-salon appointment with a Vaelora jewellery consultant.',
+  description: 'Book a private video consultation or an in-salon appointment with a Ardhvi jewellery consultant.',
   alternates: { canonical: '/book-appointment' },
-  openGraph: { title: 'Book a Consultation | Vaelora', url: '/book-appointment' },
+  openGraph: { title: 'Book a Consultation | Ardhvi', url: '/book-appointment' },
 };
 
 export default function BookAppointmentPage() {
@@ -20,7 +20,7 @@ export default function BookAppointmentPage() {
         crumb="Book a Consultation"
         eyebrow="Private Appointments"
         title="Time, set aside for you."
-        intro="Meet a Vaelora consultant over video from anywhere in India, or visit our Mumbai salon. Complimentary, unhurried and without obligation."
+        intro="Meet a Ardhvi consultant over video from anywhere in India, or visit our Mumbai salon. Complimentary, unhurried and without obligation."
       />
 
       <section className="container grid gap-12 pb-24 lg:grid-cols-[1fr_1.2fr] lg:gap-20">

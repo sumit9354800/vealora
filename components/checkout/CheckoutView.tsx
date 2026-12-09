@@ -286,7 +286,7 @@ export default function CheckoutView() {
                         className="overflow-hidden"
                       >
                         <p className="border border-t-0 border-emerald p-4 text-xs text-charcoal-soft">
-                          You will enter card details securely in the payment window. Vaelora never stores card numbers.
+                          You will enter card details securely in the payment window. Ardhvi never stores card numbers.
                         </p>
                       </motion.div>
                     )}

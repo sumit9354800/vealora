@@ -59,7 +59,7 @@ export default function SearchOverlay() {
             </div>
             <div className="mx-auto mt-4 max-w-3xl">
               <label htmlFor="site-search" className="eyebrow">
-                Search Vaelora
+                Search Ardhvi
               </label>
               <div className="mt-4 flex items-center gap-4 border-b border-gold pb-3">
                 <Search size={22} strokeWidth={1.25} className="text-gold-dark" />

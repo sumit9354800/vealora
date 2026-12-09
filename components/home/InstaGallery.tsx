@@ -9,7 +9,7 @@ export default function InstaGallery() {
   return (
     <section className="pb-16 md:pb-24" aria-labelledby="insta-heading">
       <div className="container mb-10 flex flex-col items-center text-center">
-        <p className="eyebrow">@vaelora</p>
+        <p className="eyebrow">@ardhvi</p>
         <h2 id="insta-heading" className="mt-3 font-serif text-4xl font-light md:text-5xl">
           As worn by you
         </h2>

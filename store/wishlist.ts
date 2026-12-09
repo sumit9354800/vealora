@@ -22,6 +22,6 @@ export const useWishlist = create<WishlistState>()(
       has: (id) => get().ids.includes(id),
       remove: (id) => set((s) => ({ ids: s.ids.filter((x) => x !== id) })),
     }),
-    { name: 'vaelora-wishlist', storage: createJSONStorage(() => localStorage) },
+    { name: 'ardhvi-wishlist', storage: createJSONStorage(() => localStorage) },
   ),
 );
