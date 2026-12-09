@@ -1,0 +1,218 @@
+[
+  {
+    "id": "vl-001", "slug": "aria-solitaire-ring", "sku": "VL-RG-001", "name": "Aria Solitaire Ring",
+    "category": "rings", "metal": "18k-gold", "stone": "diamond", "price": 145000, "compareAtPrice": null,
+    "weight": "3.20 g", "purity": "18K (750)", "carat": "0.50 ct",
+    "images": ["ring-01", "ring-02"],
+    "description": "A single round brilliant diamond, held high in a four-claw setting on a softly tapered band. Quiet, certain and made to be worn for a lifetime.",
+    "tags": ["solitaire", "engagement", "classic"], "occasion": ["bridal", "anniversary"],
+    "isNew": false, "isBestseller": true, "createdAt": "2026-03-02"
+  },
+  {
+    "id": "vl-002", "slug": "seren-eternity-band", "sku": "VL-RG-002", "name": "Seren Eternity Band",
+    "category": "rings", "metal": "platinum", "stone": "diamond", "price": 128000, "compareAtPrice": 139000,
+    "weight": "4.10 g", "purity": "PT950", "carat": "0.75 ct",
+    "images": ["ring-05", "ring-03"],
+    "description": "A continuous line of matched diamonds set in cool platinum. Designed to sit flush beside an engagement ring or alone.",
+    "tags": ["eternity", "wedding band", "stackable"], "occasion": ["bridal", "anniversary"],
+    "isNew": false, "isBestseller": true, "createdAt": "2026-01-18"
+  },
+  {
+    "id": "vl-003", "slug": "noor-pave-ring", "sku": "VL-RG-003", "name": "Noor Pavé Ring",
+    "category": "rings", "metal": "rose-gold", "stone": "diamond", "price": 48500, "compareAtPrice": null,
+    "weight": "2.40 g", "purity": "18K (750)", "carat": "0.18 ct",
+    "images": ["ring-03", "ring-06"],
+    "description": "Fine pavé diamonds trace the upper half of a slender rose gold band. Light enough for every day.",
+    "tags": ["pave", "everyday", "stackable"], "occasion": ["everyday", "gifting"],
+    "isNew": true, "isBestseller": false, "createdAt": "2026-11-20"
+  },
+  {
+    "id": "vl-004", "slug": "elara-lab-grown-halo-ring", "sku": "VL-RG-004", "name": "Elara Halo Ring",
+    "category": "rings", "metal": "18k-gold", "stone": "lab-grown-diamond", "price": 92000, "compareAtPrice": null,
+    "weight": "3.60 g", "purity": "18K (750)", "carat": "1.00 ct",
+    "images": ["ring-02", "ring-05"],
+    "description": "A one-carat lab-grown centre stone encircled by a delicate halo. All the light of a mined diamond, grown with care.",
+    "tags": ["halo", "lab-grown", "engagement"], "occasion": ["bridal", "anniversary"],
+    "isNew": true, "isBestseller": false, "createdAt": "2026-11-05"
+  },
+  {
+    "id": "vl-005", "slug": "mira-signet-ring", "sku": "VL-RG-005", "name": "Mira Signet Ring",
+    "category": "rings", "metal": "14k-gold", "stone": "none", "price": 26500, "compareAtPrice": null,
+    "weight": "3.80 g", "purity": "14K (585)", "carat": "—",
+    "images": ["ring-04", "ring-06"],
+    "description": "A softened oval signet in polished gold. Ready to be engraved with an initial or kept beautifully plain.",
+    "tags": ["signet", "engravable", "minimal"], "occasion": ["everyday", "gifting"],
+    "isNew": false, "isBestseller": false, "createdAt": "2026-05-14"
+  },
+  {
+    "id": "vl-006", "slug": "veda-emerald-cocktail-ring", "sku": "VL-RG-006", "name": "Veda Emerald Ring",
+    "category": "rings", "metal": "18k-gold", "stone": "gemstone", "price": 118000, "compareAtPrice": null,
+    "weight": "5.20 g", "purity": "18K (750)", "carat": "1.40 ct emerald, 0.30 ct diamond",
+    "images": ["ring-06", "ring-04"],
+    "description": "A step-cut Zambian emerald framed by diamonds, for evenings that ask for colour.",
+    "tags": ["emerald", "cocktail", "statement"], "occasion": ["festive", "anniversary"],
+    "isNew": false, "isBestseller": true, "createdAt": "2026-02-10"
+  },
+  {
+    "id": "vl-007", "slug": "luna-drop-earrings", "sku": "VL-ER-001", "name": "Luna Drop Earrings",
+    "category": "earrings", "metal": "18k-gold", "stone": "diamond", "price": 86000, "compareAtPrice": null,
+    "weight": "4.60 g", "purity": "18K (750)", "carat": "0.62 ct",
+    "images": ["earring-01", "earring-04"],
+    "description": "A pear-shaped diamond falls from a fine gold line, moving gently with every turn of the head.",
+    "tags": ["drop", "evening"], "occasion": ["festive", "gifting"],
+    "isNew": false, "isBestseller": true, "createdAt": "2026-04-08"
+  },
+  {
+    "id": "vl-008", "slug": "ira-diamond-studs", "sku": "VL-ER-002", "name": "Ira Diamond Studs",
+    "category": "earrings", "metal": "platinum", "stone": "diamond", "price": 72000, "compareAtPrice": 79000,
+    "weight": "2.10 g", "purity": "PT950", "carat": "0.50 ct total",
+    "images": ["earring-02", "earring-01"],
+    "description": "The essential pair. Two round brilliants in a low, secure basket setting for daily wear.",
+    "tags": ["studs", "classic", "everyday"], "occasion": ["everyday", "gifting"],
+    "isNew": false, "isBestseller": true, "createdAt": "2026-01-05"
+  },
+  {
+    "id": "vl-009", "slug": "sana-pearl-huggies", "sku": "VL-ER-003", "name": "Sana Pearl Huggies",
+    "category": "earrings", "metal": "14k-gold", "stone": "gemstone", "price": 18500, "compareAtPrice": null,
+    "weight": "2.30 g", "purity": "14K (585)", "carat": "—",
+    "images": ["earring-03", "earring-05"],
+    "description": "Small gold huggies with a freshwater pearl that can be worn on or off.",
+    "tags": ["pearl", "huggie", "convertible"], "occasion": ["everyday", "gifting"],
+    "isNew": true, "isBestseller": false, "createdAt": "2026-11-28"
+  },
+  {
+    "id": "vl-010", "slug": "kaia-hoop-earrings", "sku": "VL-ER-004", "name": "Kaia Hoop Earrings",
+    "category": "earrings", "metal": "rose-gold", "stone": "lab-grown-diamond", "price": 54000, "compareAtPrice": null,
+    "weight": "3.90 g", "purity": "18K (750)", "carat": "0.40 ct",
+    "images": ["earring-04", "earring-03"],
+    "description": "Medium hoops lined on the front face with lab-grown diamonds. Polished on the inside for comfort.",
+    "tags": ["hoops", "lab-grown"], "occasion": ["everyday", "festive"],
+    "isNew": true, "isBestseller": false, "createdAt": "2026-10-30"
+  },
+  {
+    "id": "vl-011", "slug": "rani-chandbali-earrings", "sku": "VL-ER-005", "name": "Rani Chandbali Earrings",
+    "category": "earrings", "metal": "18k-gold", "stone": "diamond", "price": 235000, "compareAtPrice": null,
+    "weight": "14.80 g", "purity": "18K (750)", "carat": "2.10 ct",
+    "images": ["earring-05", "earring-01"],
+    "description": "A modern chandbali, its crescent outlined in diamonds and finished with hand-set briolettes. Made for the wedding season.",
+    "tags": ["chandbali", "bridal", "heritage"], "occasion": ["bridal", "festive"],
+    "isNew": false, "isBestseller": true, "createdAt": "2026-06-12"
+  },
+  {
+    "id": "vl-012", "slug": "celeste-tennis-necklace", "sku": "VL-NK-001", "name": "Celeste Tennis Necklace",
+    "category": "necklaces", "metal": "18k-gold", "stone": "diamond", "price": 348000, "compareAtPrice": null,
+    "weight": "18.50 g", "purity": "18K (750)", "carat": "5.20 ct",
+    "images": ["necklace-03", "necklace-01"],
+    "description": "Graduated diamonds in a fluid line that settles softly at the collarbone. Our most considered piece.",
+    "tags": ["tennis", "statement", "heirloom"], "occasion": ["bridal", "anniversary"],
+    "isNew": false, "isBestseller": true, "createdAt": "2026-02-22"
+  },
+  {
+    "id": "vl-013", "slug": "tara-layered-necklace", "sku": "VL-NK-002", "name": "Tara Layered Necklace",
+    "category": "necklaces", "metal": "14k-gold", "stone": "none", "price": 32000, "compareAtPrice": null,
+    "weight": "5.10 g", "purity": "14K (585)", "carat": "—",
+    "images": ["necklace-02", "necklace-05"],
+    "description": "Two fine chains joined at the clasp, so they always fall in perfect order.",
+    "tags": ["layered", "chain", "everyday"], "occasion": ["everyday", "gifting"],
+    "isNew": true, "isBestseller": false, "createdAt": "2026-11-15"
+  },
+  {
+    "id": "vl-014", "slug": "amara-diamond-collar", "sku": "VL-NK-003", "name": "Amara Diamond Collar",
+    "category": "necklaces", "metal": "platinum", "stone": "diamond", "price": 298000, "compareAtPrice": null,
+    "weight": "22.00 g", "purity": "PT950", "carat": "3.80 ct",
+    "images": ["necklace-01", "necklace-04"],
+    "description": "A structured collar of marquise and round diamonds, designed to frame a bridal neckline.",
+    "tags": ["collar", "bridal"], "occasion": ["bridal"],
+    "isNew": false, "isBestseller": false, "createdAt": "2026-07-01"
+  },
+  {
+    "id": "vl-015", "slug": "zoya-gemstone-necklace", "sku": "VL-NK-004", "name": "Zoya Sapphire Necklace",
+    "category": "necklaces", "metal": "18k-gold", "stone": "gemstone", "price": 112000, "compareAtPrice": 124000,
+    "weight": "9.40 g", "purity": "18K (750)", "carat": "2.20 ct sapphire",
+    "images": ["necklace-04", "necklace-03"],
+    "description": "Ceylon sapphires alternate with gold beads along a fine chain. Colour, kept quiet.",
+    "tags": ["sapphire", "colour"], "occasion": ["festive", "gifting"],
+    "isNew": false, "isBestseller": false, "createdAt": "2026-05-20"
+  },
+  {
+    "id": "vl-016", "slug": "nysa-lab-grown-riviera", "sku": "VL-NK-005", "name": "Nysa Riviera Necklace",
+    "category": "necklaces", "metal": "rose-gold", "stone": "lab-grown-diamond", "price": 165000, "compareAtPrice": null,
+    "weight": "12.30 g", "purity": "18K (750)", "carat": "4.00 ct",
+    "images": ["necklace-05", "necklace-02"],
+    "description": "A riviera of lab-grown diamonds in warm rose gold. Light, luminous, consciously made.",
+    "tags": ["riviera", "lab-grown"], "occasion": ["anniversary", "festive"],
+    "isNew": true, "isBestseller": false, "createdAt": "2026-12-01"
+  },
+  {
+    "id": "vl-017", "slug": "vira-diamond-bangle", "sku": "VL-BG-001", "name": "Vira Diamond Bangle",
+    "category": "bangles", "metal": "18k-gold", "stone": "diamond", "price": 189000, "compareAtPrice": null,
+    "weight": "16.20 g", "purity": "18K (750)", "carat": "1.50 ct",
+    "images": ["bangle-01", "bangle-04"],
+    "description": "An oval bangle with a hinged opening and a single row of diamonds across its face.",
+    "tags": ["bangle", "hinged"], "occasion": ["bridal", "festive"],
+    "isNew": false, "isBestseller": true, "createdAt": "2026-03-19"
+  },
+  {
+    "id": "vl-018", "slug": "esha-twin-bangles", "sku": "VL-BG-002", "name": "Esha Twin Bangles",
+    "category": "bangles", "metal": "14k-gold", "stone": "none", "price": 58000, "compareAtPrice": null,
+    "weight": "11.00 g", "purity": "14K (585)", "carat": "—",
+    "images": ["bangle-02", "bangle-03"],
+    "description": "A pair of slender bangles, one polished and one hand-textured, made to be worn together.",
+    "tags": ["pair", "textured", "everyday"], "occasion": ["everyday", "gifting"],
+    "isNew": true, "isBestseller": false, "createdAt": "2026-11-10"
+  },
+  {
+    "id": "vl-019", "slug": "aanya-cuff-bracelet", "sku": "VL-BG-003", "name": "Aanya Cuff",
+    "category": "bangles", "metal": "rose-gold", "stone": "diamond", "price": 96000, "compareAtPrice": null,
+    "weight": "9.80 g", "purity": "18K (750)", "carat": "0.45 ct",
+    "images": ["bangle-03", "bangle-01"],
+    "description": "An open cuff with diamond-set terminals that meet just above the wrist bone.",
+    "tags": ["cuff", "modern"], "occasion": ["anniversary", "gifting"],
+    "isNew": false, "isBestseller": false, "createdAt": "2026-04-25"
+  },
+  {
+    "id": "vl-020", "slug": "lyra-tennis-bracelet", "sku": "VL-BG-004", "name": "Lyra Tennis Bracelet",
+    "category": "bangles", "metal": "platinum", "stone": "lab-grown-diamond", "price": 124000, "compareAtPrice": 135000,
+    "weight": "10.40 g", "purity": "PT950", "carat": "3.00 ct",
+    "images": ["bangle-04", "bangle-02"],
+    "description": "A supple line of lab-grown diamonds with a hidden box clasp and double safety catch.",
+    "tags": ["tennis", "lab-grown"], "occasion": ["anniversary", "bridal"],
+    "isNew": false, "isBestseller": true, "createdAt": "2026-02-14"
+  },
+  {
+    "id": "vl-021", "slug": "ivy-solitaire-pendant", "sku": "VL-PD-001", "name": "Ivy Solitaire Pendant",
+    "category": "pendants", "metal": "18k-gold", "stone": "diamond", "price": 64000, "compareAtPrice": null,
+    "weight": "2.60 g", "purity": "18K (750)", "carat": "0.30 ct",
+    "images": ["pendant-01", "pendant-03"],
+    "description": "A single diamond that seems to float on a whisper-fine chain. The first piece many of our clients buy.",
+    "tags": ["solitaire", "everyday"], "occasion": ["everyday", "gifting"],
+    "isNew": false, "isBestseller": true, "createdAt": "2026-01-25"
+  },
+  {
+    "id": "vl-022", "slug": "dia-teardrop-pendant", "sku": "VL-PD-002", "name": "Dia Ruby Teardrop Pendant",
+    "category": "pendants", "metal": "rose-gold", "stone": "gemstone", "price": 38500, "compareAtPrice": null,
+    "weight": "3.10 g", "purity": "18K (750)", "carat": "0.80 ct ruby",
+    "images": ["pendant-02", "pendant-04"],
+    "description": "A pear-cut ruby in a fine rose gold bezel. Warm against the skin, festive without trying.",
+    "tags": ["ruby", "teardrop"], "occasion": ["festive", "gifting"],
+    "isNew": true, "isBestseller": false, "createdAt": "2026-11-25"
+  },
+  {
+    "id": "vl-023", "slug": "aksha-initial-pendant", "sku": "VL-PD-003", "name": "Aksha Initial Pendant",
+    "category": "pendants", "metal": "14k-gold", "stone": "none", "price": 12500, "compareAtPrice": null,
+    "weight": "1.40 g", "purity": "14K (585)", "carat": "—",
+    "images": ["pendant-03", "pendant-01"],
+    "description": "A hand-finished gold disc, engraved with the initial of your choice. A gift that is entirely theirs.",
+    "tags": ["initial", "personalised", "engravable"], "occasion": ["gifting", "everyday"],
+    "isNew": false, "isBestseller": false, "createdAt": "2026-06-30"
+  },
+  {
+    "id": "vl-024", "slug": "sol-lab-grown-pendant", "sku": "VL-PD-004", "name": "Sol Halo Pendant",
+    "category": "pendants", "metal": "platinum", "stone": "lab-grown-diamond", "price": 46000, "compareAtPrice": null,
+    "weight": "2.20 g", "purity": "PT950", "carat": "0.60 ct",
+    "images": ["pendant-04", "pendant-02"],
+    "description": "A round lab-grown diamond within a soft halo, suspended from a platinum cable chain.",
+    "tags": ["halo", "lab-grown"], "occasion": ["anniversary", "gifting"],
+    "isNew": true, "isBestseller": false, "createdAt": "2026-10-18"
+  }
+]
